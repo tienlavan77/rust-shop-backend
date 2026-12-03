@@ -1,0 +1,9 @@
+{
+  "id": 2343,
+  "name": "webshop",
+  "slug": "webshopbe",
+  "root_path": "/home/data/sites/rust-programs/shop.dev/backend",
+  "git_repository_url": "https://github.com/tienlavan77/rust-shop-backend.git",
+  "description": "A backend shop buy anything",
+  "language": "rust"
+}
